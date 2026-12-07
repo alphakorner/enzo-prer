@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marquee infini — Alpha Korner</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"><style>:root{--ak-mq-bg:#0a0a0b;--ak-mq-text:#d4d4d8;--ak-mq-muted:#8b8b96;--ak-mq-gap:56px;--ak-mq-speed:32s;--ak-mq-fade:14%}html,body{height:100%;margin:0}body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;overflow-x:hidden;grid-template-columns:minmax(0,1fr);background:radial-gradient(1100px 520px at 50% 50%,#141418 0%,var(--ak-mq-bg) 65%);font-family:Inter,system-ui,sans-serif;color:var(--ak-mq-text)}.ak-mq-stage{width:100%;min-width:0;padding:24px 0;text-align:center}.ak-mq-kicker{margin:0 0 30px;font-size:.8rem;letter-spacing:.28em;text-transform:uppercase;color:var(--ak-mq-muted);padding:0 16px}.ak-mq{position:relative;display:flex;overflow:hidden;width:min(1200px,100%);margin:0 auto 22px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--ak-mq-fade),#000 calc(100% - var(--ak-mq-fade)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--ak-mq-fade),#000 calc(100% - var(--ak-mq-fade)),transparent)}.ak-mq:focus-visible{outline:2px solid #818cf8;outline-offset:4px;border-radius:8px}.ak-mq-track{display:flex;flex-shrink:0;gap:var(--ak-mq-gap);padding-right:var(--ak-mq-gap);animation:ak-mq-scroll var(--ak-mq-speed) linear infinite}.ak-mq-rev .ak-mq-track{animation-direction:reverse;animation-duration:calc(var(--ak-mq-speed) * 1.25)}.ak-mq:hover .ak-mq-track,.ak-mq:focus-within .ak-mq-track,.ak-mq:focus .ak-mq-track{animation-play-state:paused}@keyframes ak-mq-scroll{to{transform:translate(-100%)}}.ak-mq-item{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;font-weight:700;font-size:clamp(1.2rem,2vw,1.6rem);letter-spacing:-.02em;color:var(--ak-mq-muted);transition:color .3s ease,transform .3s cubic-bezier(.34,1.56,.64,1)}.ak-mq-item svg{width:1.3em;height:1.3em;flex-shrink:0}.ak-mq-item:hover{color:#fff;transform:scale(1.06)}.ak-mq-word{font-size:clamp(1.8rem,4.6vw,3.2rem);font-weight:800;color:#52525b}.ak-mq-word:hover{color:#e4e4e7}.ak-mq-dot{color:#818cf8}@media(prefers-reduced-motion:reduce){.ak-mq-track{animation:none}.ak-mq{flex-wrap:wrap;justify-content:center;-webkit-mask-image:none;mask-image:none}.ak-mq-track[aria-hidden=true]{display:none}.ak-mq-track{flex-wrap:wrap;justify-content:center;flex-shrink:1;padding:0 16px}}
+</style></head>
+<body>
+<main class="ak-mq-stage">
+<p class="ak-mq-kicker">Ils nous font confiance</p>
+<!-- Rangée 1 : logos fictifs -->
+<div class="ak-mq" tabindex="0" aria-label="Défilement de logos partenaires (fictifs), pause au survol">
+<div class="ak-mq-track">
+<span class="ak-mq-item"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="4" fill="currentColor"/></svg>Orbitek</span>
+<span class="ak-mq-item"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 26L16 5l12 21z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Vertexa</span>
+<span class="ak-mq-item"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="5" width="22" height="22" rx="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M11 16h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Blokio</span>
+<span class="ak-mq-item"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 20c4-10 16-10 20 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="22" r="3" fill="currentColor"/></svg>Lumora</span>
+<span class="ak-mq-item"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 6v20M24 6v20M8 16h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Helixo</span>
+<span class="ak-mq-item"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4l3.5 8.5L28 16l-8.5 3.5L16 28l-3.5-8.5L4 16l8.5-3.5z" fill="currentColor"/></svg>Stellar&amp;Co</span>
+<span class="ak-mq-item"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 10l10 6 10-6M6 16l10 6 10-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Layerly</span>
+</div>
+<div class="ak-mq-track" aria-hidden="true">
+<span class="ak-mq-item"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="4" fill="currentColor"/></svg>Orbitek</span>
+<span class="ak-mq-item"><svg viewBox="0 0 32 32"><path d="M4 26L16 5l12 21z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Vertexa</span>
+<span class="ak-mq-item"><svg viewBox="0 0 32 32"><rect x="5" y="5" width="22" height="22" rx="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M11 16h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Blokio</span>
+<span class="ak-mq-item"><svg viewBox="0 0 32 32"><path d="M6 20c4-10 16-10 20 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="22" r="3" fill="currentColor"/></svg>Lumora</span>
+<span class="ak-mq-item"><svg viewBox="0 0 32 32"><path d="M8 6v20M24 6v20M8 16h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Helixo</span>
+<span class="ak-mq-item"><svg viewBox="0 0 32 32"><path d="M16 4l3.5 8.5L28 16l-8.5 3.5L16 28l-3.5-8.5L4 16l8.5-3.5z" fill="currentColor"/></svg>Stellar&amp;Co</span>
+<span class="ak-mq-item"><svg viewBox="0 0 32 32"><path d="M6 10l10 6 10-6M6 16l10 6 10-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>Layerly</span>
+</div>
+</div>
+<!-- Rangée 2 : mots, sens inverse -->
+<div class="ak-mq ak-mq-rev" tabindex="0" aria-label="Défilement de mots-clés, pause au survol">
+<div class="ak-mq-track">
+<span class="ak-mq-item ak-mq-word">Design <span class="ak-mq-dot">✦</span></span>
+<span class="ak-mq-item ak-mq-word">Performance <span class="ak-mq-dot">✦</span></span>
+<span class="ak-mq-item ak-mq-word">Accessibilité <span class="ak-mq-dot">✦</span></span>
+<span class="ak-mq-item ak-mq-word">Motion <span class="ak-mq-dot">✦</span></span>
+<span class="ak-mq-item ak-mq-word">SEO <span class="ak-mq-dot">✦</span></span>
+</div>
+<div class="ak-mq-track" aria-hidden="true">
+<span class="ak-mq-item ak-mq-word">Design <span class="ak-mq-dot">✦</span></span>
+<span class="ak-mq-item ak-mq-word">Performance <span class="ak-mq-dot">✦</span></span>
+<span class="ak-mq-item ak-mq-word">Accessibilité <span class="ak-mq-dot">✦</span></span>
+<span class="ak-mq-item ak-mq-word">Motion <span class="ak-mq-dot">✦</span></span>
+<span class="ak-mq-item ak-mq-word">SEO <span class="ak-mq-dot">✦</span></span>
+</div>
+</div>
+</main>
+</body>
+</html>

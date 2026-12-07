@@ -1,0 +1,12 @@
+# Enzo Prer — site officiel
+
+> QG officiel du créateur de contenu Enzo Prer : vidéos TikTok et YouTube, lives Twitch, musique, avant-premières, demandes de collaboration et communauté.
+
+## Sections
+- Vidéos : dernières vidéos YouTube, TikTok, Shorts et Twitch (#videos)
+- Univers : l'histoire d'Enzo en 4 chapitres (#univers)
+- Plateformes : tous ses réseaux et le planning Twitch (#reseaux)
+- Musique : prochaine sortie, extraits et discographie (#musique)
+- Avant-première : inscription aux écoutes et vidéos en avance (#avant-premiere)
+- Collabs : formulaire pour marques, agences et médias (#collabs)
+- Communauté : mur de messages et Discord (#communaute)
