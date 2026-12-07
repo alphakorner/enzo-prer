@@ -8,7 +8,8 @@
     "build": "npm run ak && next build",
     "start": "next start",
     "preview": "npm run ak && node scripts/preview-build.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "pages": "npm run preview && node scripts/pages-build.mjs"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

@@ -1,5 +1,8 @@
 # Changelog — Enzo Prer
 
+## 7 déc. 2026, 18 h 45 — GitHub Pages
+- `npm run pages` (scripts/pages-build.mjs) : site statique publié à la racine de main (`index.html` + `site/` + `.nojekyll`) ; Pages n'affiche plus le README.
+
 ## 7 déc. 2026, 18 h 30 — fond animé et hero mobile
 - Ajout du fond global AK **Aurora** (`AlphaKorner/bg-aurora`, code d'origine, couleurs de marque, hero de démo retiré) sous la scène WebGL ; réserves : Silk Gradient (`spaceui-silk-gradient`), Dégradé mesh animé (`bg-mesh`). Non monté sur le niveau graphique « low ».
 - Blob 3D : bord de silhouette fondu (plus de crénelage), iridescence limitée à la palette orange/or/bleu (fin des reflets vert/rose), relief moins piquant, hautes lumières compressées, depthWrite désactivé.

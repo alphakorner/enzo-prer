@@ -68,4 +68,6 @@ Tout est centralisé dans `content/site.ts` :
 
 ## Déploiement
 
+GitHub Pages (vitrine statique) : `npm run pages` régénère `index.html` + `site/` à la racine, puis commit/push sur `main` → https://alphakorner.github.io/enzo-prer/ (formulaires en mode aperçu, stockés dans le navigateur).
+
 Vercel (recommandé, car les routes API sont nécessaires) : importer le dépôt et renseigner les variables d'environnement. GitHub Pages ne convient pas, faute de routes API. L'aperçu statique `preview-dist/` peut y aller, mais les formulaires y restent locaux.

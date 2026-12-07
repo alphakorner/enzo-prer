@@ -1,0 +1,1 @@
+"use client";import{a as o,b as t}from"./chunk-OV4YOQNY.js";import"./chunk-CICDAWEN.js";import"./chunk-BRWUFRFU.js";import"./chunk-BUXCD75S.js";import"./chunk-4I2R64CR.js";import{c as e}from"./chunk-HKRM4GSU.js";import{c as r}from"./chunk-LOKUJV26.js";var p=r(e());function f({children:c}){return(0,p.jsx)(o,{store:t,children:c})}export{f as default};
