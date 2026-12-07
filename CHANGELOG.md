@@ -1,4 +1,15 @@
-# Changelog — Enzo Prer (session du 7 déc. 2026)
+# Changelog — Enzo Prer
+
+## 7 déc. 2026, 18 h 30 — fond animé et hero mobile
+- Ajout du fond global AK **Aurora** (`AlphaKorner/bg-aurora`, code d'origine, couleurs de marque, hero de démo retiré) sous la scène WebGL ; réserves : Silk Gradient (`spaceui-silk-gradient`), Dégradé mesh animé (`bg-mesh`). Non monté sur le niveau graphique « low ».
+- Blob 3D : bord de silhouette fondu (plus de crénelage), iridescence limitée à la palette orange/or/bleu (fin des reflets vert/rose), relief moins piquant, hautes lumières compressées, depthWrite désactivé.
+- Antialiasing activé sur mobile (tier mid), DPR mobile 1,25 → 2, maillage du blob 48 → 64 ; le PerformanceMonitor ne descend plus sous le DPR minimal du niveau.
+- Hero mobile : nom sur 2 lignes insécables (fini « P / RER »), taille 22,5vw, ENZO blanc par défaut en CSS.
+- Mouvement réduit : animations d'entrée désactivées (elles restaient figées à mi-course), mise en page du hero et du manifeste refaite, fondus haut/bas.
+- `?tier=high|mid|low|none` pour forcer un niveau graphique (tests).
+- Dépôt GitHub privé créé : alphakorner/enzo-prer.
+
+## 7 déc. 2026 — première livraison
 
 ## Ajouté
 - Projet Next.js 16.5 / React 19 / TypeScript, App Router, en-têtes de sécurité (next.config.mjs), metadata + Open Graph + JSON-LD Person, sitemap, robots, llms.txt, icon.svg.

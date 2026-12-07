@@ -57,6 +57,7 @@ Tout est centralisé dans `content/site.ts` :
 | Communauté | `spaceui-community-wall` (Mur communautaire) | Témoignages masonry · Carte façon post X |
 | Cookies | `ovl-cookie-consent` (Bannière cookies RGPD) | Bandeau d'annonce · Toasts empilés |
 | Footer | `blk-footer-dark-social` (Footer sombre réseaux animés) | Footer riche + newsletter · Footer minimal grand logo |
+| Fond global | `bg-aurora` (Aurora) | Silk Gradient · Dégradé mesh animé |
 | Icônes réseaux | `icons.json` AK (YouTube, Instagram, Discord, Spotify, Twitch) | — |
 
 **Sur mesure, car aucun élément AK ne couvrait le besoin** (règle 5 du protocole) :
